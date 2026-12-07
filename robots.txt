@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://agglodex.com/sitemap.xml
+Sitemap: https://zh82.com/sitemap.xml
